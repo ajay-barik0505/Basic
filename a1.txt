@@ -1,0 +1,16 @@
+  746  git add .
+  747  git commit -m "adde a4.txt" a4.txt
+  748  git log --oneline
+  749  git merge first
+  750  git status
+  751  git log --oneline
+  752  git checkout first 
+  753  git branch
+  754  git push origin first
+  755  git branch -m first second
+  756  git branch
+  757  git branch -D first
+  758  git branch -D second
+  759  git remote add origin https://github.com/ajay-barik0505/Basic.git
+  760  git remote -v
+  761  git push origin second
